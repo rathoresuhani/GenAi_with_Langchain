@@ -1,0 +1,13 @@
+Retrieval Augmented Generation, commonly known as RAG, is an advanced technique used in modern Artificial Intelligence systems to improve the accuracy and reliability of language models. Traditional AI models like ChatGPT or Gemini generate answers based only on the data they were trained on. This means they do not have access to private documents, new information, or organization-specific knowledge.
+
+RAG solves this problem by combining two important processes: retrieval and generation. In the retrieval phase, the system searches through external data sources such as documents, PDFs, databases, or websites to find the most relevant information related to a user’s query. In the generation phase, a large language model uses that retrieved information to generate a meaningful and accurate response.
+
+The main advantage of RAG is that it allows AI systems to answer questions based on up-to-date and customized data instead of relying only on general knowledge. This makes RAG extremely useful for real-world applications such as customer support bots, company knowledge assistants, legal document analysis, and educational tools.
+
+A typical RAG system works in several steps. First, documents are collected and loaded into the system. These documents are then divided into smaller pieces called chunks so that they can be processed easily. Each chunk is converted into numerical representations called embeddings. These embeddings are stored in a special database known as a vector database. 
+
+When a user asks a question, the system converts the question into an embedding and searches the vector database to find the most relevant chunks of information. These retrieved chunks are then passed to a language model along with the user’s question. The language model reads the provided information and generates a final answer based on it.
+
+RAG is considered better than simple question-answering systems because it reduces hallucinations, improves factual accuracy, and allows organizations to use their own private data securely. Instead of retraining a model every time new information is added, RAG enables dynamic access to updated documents, making AI systems more flexible and intelligent.
+
+In simple words, RAG is a smart method that helps AI models think with external knowledge instead of guessing answers. It acts like a bridge between large language models and real-world data, making AI responses more reliable, relevant, and useful.
